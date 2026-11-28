@@ -1,3 +1,14 @@
+```text
+             .oo.
+           .o$$$$$o.       o$             .o$
+           $$$'   `$$$o.   $$             $$$
+ o$    $o  $$$      `$$$   $$  .o$$$o.    $$$$$o.  .o$$o.
+   `$..$'.  $$$      $$$.  $$      `$$    $$' `$$  $$'
+     .$$.`:. $$$    o$$':  $$  .o$$$$$    $$   $$  `$$$$o.
+   .$$'`$$.:: $$$oo$$$'.:  $$  $$' `$$    $$$  $$      `$$
+   $'    `$'   `$$$$$"'.:' $$  `$$$$$$$   `$$$$$' `$$$$$'      \>xDlabs.iNfO
+```
+
 # xDlabs.PodeHelper
 
 A lightweight **Tailwind CSS + DaisyUI** web UI framework for **Pode**, featuring built-in theme switching and real-time data updates without page reloads.
