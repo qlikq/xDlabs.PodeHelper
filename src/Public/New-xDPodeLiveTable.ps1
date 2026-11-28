@@ -1,29 +1,29 @@
 function New-xDPodeLiveTable {
     <#
     .SYNOPSIS
-        Generuje tabele DaisyUI, ktora sama odswieza dane z endpointu REST bez przeladowania strony.
+        Generates a DaisyUI table that automatically refreshes from a REST endpoint without reloading the page.
 
     .DESCRIPTION
-        Zamiast recznie pisac kod JavaScript do pobierania danych co kilka sekund, podajesz ID tabeli,
-        adres API (np. '/api/orders'), nazwy kolumn oraz interwal odswiezania w sekundach.
-        Tabela sama pobiera JSON i aktualizuje wiersze w tle.
+        Instead of writing JavaScript polling code by hand, you give this function a table ID,
+        an API URL (e.g. '/api/orders'), column names, and a refresh interval in seconds.
+        The table fetches JSON in the background and updates its rows automatically.
 
     .PARAMETER Id
-        Unikalne ID elementu HTML tabeli (np. 'ordersTable').
+        Unique HTML element ID for the table (e.g. 'ordersTable').
 
     .PARAMETER ApiUrl
-        Sciezka lub adres URL endpointu zwracajacego tablice obiektow JSON (np. '/api/orders').
+        API endpoint URL returning a JSON array of objects (e.g. '/api/orders').
 
     .PARAMETER Columns
-        Lista nazw wlasciwosci JSON do wyswietlenia jako kolumny tabeli.
+        List of JSON property names to display as table columns.
 
     .PARAMETER RefreshSeconds
-        Co ile sekund tabela ma odswiezac dane (domyslnie 5).
+        Refresh interval in seconds (defaults to 5).
 
     .EXAMPLE
         $tableHtml = New-xDPodeLiveTable -Id 'ordersTable' -ApiUrl '/api/orders' -Columns @('orderId', 'principal', 'status') -RefreshSeconds 5
 
-        Tworzy tabele odswiezajaca sie co 5 sekund z /api/orders.
+        Creates a table that refreshes every 5 seconds from /api/orders.
     #>
     [CmdletBinding(SupportsShouldProcess)]
     [OutputType([string])]
