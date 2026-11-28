@@ -1,14 +1,14 @@
 # xDlabs.PodeHelper
 
-Lekki framework UI dla **Pode** oparty o **Tailwind CSS + DaisyUI** z przełącznikiem motywów i odświeżaniem danych w czasie rzeczywistym bez przeładowania strony.
+A lightweight **Tailwind CSS + DaisyUI** web UI framework for **Pode**, featuring built-in theme switching and real-time data updates without page reloads.
 
-## Instalacja z feedu `xDlabs-Public`
+## Installation from `xDlabs-Public` feed
 
 ```powershell
 Install-PSResource -Name 'xDlabs.PodeHelper' -Repository 'xDlabs-Public'
 ```
 
-## Przykład użycia
+## Example
 
 ```powershell
 $table = New-xDPodeLiveTable -Id 'orders' -ApiUrl '/api/orders' -Columns @('orderId', 'principal', 'status') -RefreshSeconds 5
